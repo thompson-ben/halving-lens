@@ -8,7 +8,7 @@ export const STORED_BRIEFS: StoredBrief[] = [
   {
     "slug": "2026-12-03",
     "dateLabel": "3 December 2026",
-    "generatedAt": "2026-12-03T08:02:02.402Z",
+    "generatedAt": "2026-12-03T08:47:38.572Z",
     "headline": "Bitcoin slips to $58,913.25 as the cycle read stays historically cool",
     "phaseLabel": "Later-running mid-cycle expansion",
     "heat": "cool",
