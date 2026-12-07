@@ -6,6 +6,117 @@ import type { WeeklyReport } from "../weekly";
 
 export const WEEKLIES: WeeklyReport[] = [
   {
+    "slug": "2026-W50",
+    "edition": 80,
+    "weekLabel": "Week of 7–13 Dec 2026",
+    "generatedAt": "2026-12-07",
+    "executiveSummary": [
+      "Bitcoin is deep value by historical standards, at the 3th percentile of its range.",
+      "Context Score is 92/100 — strong historical context.",
+      "Sentiment sits in extreme fear (Fear & Greed 6).",
+      "This week most resembles Sep 2022 (91% match).",
+      "The cycle continues to run later-running mid-cycle expansion."
+    ],
+    "biggestStory": {
+      "title": "Value and fear arrived together",
+      "body": "The week's defining feature was the rare overlap of a deep value valuation — cheaper than 97% of Bitcoin's history — with sentiment in extreme fear. Historically, the crowd has been most fearful precisely when, by the numbers, conditions were most constructive. This week sat squarely in that pattern."
+    },
+    "chartNarrative": "drawdown",
+    "whatChanged": [
+      {
+        "label": "Context Score",
+        "from": "92",
+        "to": "92",
+        "dir": "flat"
+      },
+      {
+        "label": "Accumulation Index",
+        "from": "5",
+        "to": "5",
+        "dir": "flat"
+      },
+      {
+        "label": "Fear & Greed",
+        "from": "8",
+        "to": "6",
+        "dir": "down"
+      },
+      {
+        "label": "Sentiment",
+        "from": "—",
+        "to": "Extreme fear",
+        "dir": "flat"
+      }
+    ],
+    "marketHealth": [
+      {
+        "label": "Historical value",
+        "value": "Deep Value",
+        "color": "#5fd0a0",
+        "strength": 3,
+        "metric": "5/100"
+      },
+      {
+        "label": "Sentiment",
+        "value": "Extreme fear",
+        "color": "#e8786f",
+        "strength": 3,
+        "metric": "6/100"
+      },
+      {
+        "label": "Cycle position",
+        "value": "Cooling",
+        "color": "#5fd0a0",
+        "strength": 3,
+        "metric": "2/100"
+      },
+      {
+        "label": "ETF demand",
+        "value": "Weak",
+        "color": "#e8786f",
+        "strength": 2,
+        "metric": "−$556.66M/wk"
+      },
+      {
+        "label": "Momentum",
+        "value": "Positive",
+        "color": "#5fd0a0",
+        "strength": 3,
+        "metric": "+8.2%"
+      }
+    ],
+    "similar": {
+      "match": "Sep 2022",
+      "similarity": 91,
+      "body": "Today most closely resembles Sep 2022. The resemblance isn't the date — it's the setup: a similar position in the cycle, a comparable drawdown from the high, and a deep value valuation backdrop, with sentiment in extreme fear. What followed then is context, not a forecast."
+    },
+    "historicalInsight": "Bitcoin has fallen 30% or more from a high more than a dozen times — and gone on to a new cycle high every time so far.",
+    "researchDesk": "Step back from the week's candles and a simple fact remains: Bitcoin is trading cheaper than 97% of its recorded history. That doesn't predict anything — history never does — but it changes the question a serious observer asks. The question stops being \"what will it do next week?\" and becomes \"how often has the setup looked like this, and what tended to follow over the cycle?\" The closest historical rhyme this week is Sep 2022, a 91% match. The resemblance is structural — a comparable position in the cycle and a similar valuation backdrop — not a promise that the same script plays out. The throughline of every HalvingLens edition holds here too: judge the present against Bitcoin's own history, not against expectations. The ETF era has changed the market's plumbing; it has not changed the behaviour that runs through it.",
+    "weekAhead": [
+      "ETF flows — whether institutional demand confirms or diverges from price.",
+      "Sentiment extremes — fear and greed matter most at the edges.",
+      "Cycle timing — how this cycle's pace compares with prior ones.",
+      "Historical divergence — where today keeps breaking from the 2016/2020 template."
+    ],
+    "longView": "In the arc of the current cycle, this week reads as deep value territory — day 960 from the halving, with the cycle running slower and flatter than its predecessors. Zoomed out, the signal is less about any single week and more about how persistently this cycle has diverged from the template that came before it.",
+    "education": "Bitcoin has fallen 30% or more from a high more than a dozen times — and gone on to a new cycle high every time so far.",
+    "contextScore": {
+      "score": 92,
+      "label": "Strong historical context",
+      "stars": 5
+    },
+    "metrics": {
+      "price": 46334.579977,
+      "fearGreed": 6,
+      "accumulationScore": 5,
+      "accumulationBand": "Historically Deep Value",
+      "contextScore": 92,
+      "cycleDay": 960,
+      "sentiment": "Extreme fear"
+    },
+    "search": "bitcoin is deep value by historical standards, at the 3th percentile of its range. context score is 92/100 — strong historical context. sentiment sits in extreme fear (fear & greed 6). this week most resembles sep 2022 (91% match). the cycle continues to run later-running mid-cycle expansion. value and fear arrived together the week's defining feature was the rare overlap of a deep value valuation — cheaper than 97% of bitcoin's history — with sentiment in extreme fear. historically, the crowd has been most fearful precisely when, by the numbers, conditions were most constructive. this week sat squarely in that pattern. step back from the week's candles and a simple fact remains: bitcoin is trading cheaper than 97% of its recorded history. that doesn't predict anything — history never does — but it changes the question a serious observer asks. the question stops being \"what will it do next week?\" and becomes \"how often has the setup looked like this, and what tended to follow over the cycle?\" the closest historical rhyme this week is sep 2022, a 91% match. the resemblance is structural — a comparable position in the cycle and a similar valuation backdrop — not a promise that the same script plays out. the throughline of every halvinglens edition holds here too: judge the present against bitcoin's own history, not against expectations. the etf era has changed the market's plumbing; it has not changed the behaviour that runs through it. in the arc of the current cycle, this week reads as deep value territory — day 960 from the halving, with the cycle running slower and flatter than its predecessors. zoomed out, the signal is less about any single week and more about how persistently this cycle has diverged from the template that came before it. today most closely resembles sep 2022. the resemblance isn't the date — it's the setup: a similar position in the cycle, a comparable drawdown from the high, and a deep value valuation backdrop, with sentiment in extreme fear. what followed then is context, not a forecast. bitcoin has fallen 30% or more from a high more than a dozen times — and gone on to a new cycle high every time so far. extreme fear historically deep value"
+  },
+  {
     "slug": "2026-W49",
     "edition": 80,
     "weekLabel": "Week of 30 Nov–6 Dec 2026",
